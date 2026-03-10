@@ -1,0 +1,81 @@
+:root{
+    --primary:#0B1F3A;
+    --secondary:#00C2FF;
+    --bg: #ffffff;
+}
+
+.topbar{
+    position: relative;
+    background:var(--primary);
+    color:white;
+    font-size:14px;
+}
+
+.nav-bg{
+    background-color: #0B1F3A;
+}
+
+.center{
+    justify-content: center;
+}
+
+.hero{
+    background:linear-gradient(90deg,rgba(11,31,58,.75),rgba(0,194,255,.75)), url('images/hero.webp');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    width: auto;
+    padding: 10rem;
+}
+
+footer{
+    background-color: #0B1F3A;
+}
+
+
+/* teszt */
+.card-stack{
+    position:relative;
+}
+
+.card-bg{
+    position:absolute;
+    top:-0.50rem;
+    bottom:-0.50rem;
+    left:0;
+    right:0;
+    background: #0B1F3A;
+    background: linear-gradient(180deg,rgba(11, 31, 58, 1) 0%, rgba(0, 194, 255, 1) 100%);
+    border-radius:40px;
+    z-index:0;
+}
+
+.card-stack .card{
+    position:relative;
+    z-index:1;
+}
+
+.line-color{
+    background: #0B1F3A;
+    background: linear-gradient(99deg,rgba(11, 31, 58, 1) 0%, rgba(0, 194, 255, 1) 100%);
+}
+
+.accent {
+            color: var(--secondary);
+        }
+        .hero-bg {
+            background: linear-gradient(90deg, rgba(11,31,58,0.8), rgba(0,194,255,0.8));
+        }
+        .card-icon {
+            font-size: 1.6rem;
+            width: 56px;
+            height: 56px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            border-radius: .5rem;
+            background: rgba(11,31,58,0.6);
+        }
+
+.hero-bg-ri { background: linear-gradient(90deg, rgba(11,31,58,0.4), rgba(0,194,255,0.2)); }
+.card-icon-ri { font-size: 1.6rem; width:56px; height:56px; display:flex; align-items:center; justify-content:center; border-radius:.5rem; background: rgba(11,31,58,0.6); }
